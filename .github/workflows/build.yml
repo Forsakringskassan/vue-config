@@ -20,7 +20,7 @@ jobs:
             - name: Install dependencies
               run: npm ci
             - name: Vitest
-              uses: Forsakringskassan/vitest-config@377b52787267326aadb6f3e84cd0c00241f38ef7 # v5.1.0
+              uses: Forsakringskassan/vitest-config@3296109feabe0328e677f1c01f305c68952231ee # v5.2.0
             - name: Build
               run: npm run --if-present build
 
@@ -42,4 +42,4 @@ jobs:
             - name: Install Vite ${{ matrix.vite-version }}
               run: npm install --no-save $(npx -y npm-min-peer vite --major ${{ matrix.vite-version }} --with-name)
             - name: Vitest
-              uses: Forsakringskassan/vitest-config@377b52787267326aadb6f3e84cd0c00241f38ef7 # v5.1.0
+              uses: Forsakringskassan/vitest-config@3296109feabe0328e677f1c01f305c68952231ee # v5.2.0
